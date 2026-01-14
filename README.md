@@ -43,5 +43,5 @@ Verifica a existência de um username em plataformas populares:
 Clone o repositório:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/SimpleOSINT.git
+git clone https://github.com/joaopnunes/SimpleOSINT.git
 cd SimpleOSINT
